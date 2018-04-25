@@ -1,6 +1,6 @@
 # Welcome to the ruuvitag_fw wiki!
 
-These are the firmware projects currently available:
+These are the firmware projects currently available under ruuvi_examples:
 
 
 ## ruuvi_firmware
