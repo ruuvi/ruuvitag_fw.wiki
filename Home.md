@@ -14,5 +14,5 @@ In **raw mode** a packet is sent out which must be interpreted by one of several
 * UID unique, static ID with a 10-byte Namespace component and a 6-byte Instance component.
 * [TLM](https://github.com/google/eddystone/blob/master/eddystone-tlm/tlm-plain.md) Battery voltage, Temperature, Seconds since reset
 * [URL](https://github.com/google/eddystone/tree/master/eddystone-url) max 17 encoded character URL
-* EID Ephemeral ID
+* [EID](https://github.com/google/eddystone/tree/master/eddystone-eid) Ephemeral ID 8 byte
 * GATT service
