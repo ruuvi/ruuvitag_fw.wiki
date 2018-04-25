@@ -1,4 +1,4 @@
-Welcome to the ruuvitag_fw wiki!
+# Welcome to the ruuvitag_fw wiki!
 
 These are the firmware projects currently available:
 
