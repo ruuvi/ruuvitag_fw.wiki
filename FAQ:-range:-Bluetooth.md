@@ -1,4 +1,4 @@
-The range of bluetooth and specifically the nRF52832 are very dependent on the radio blocking between the transmitter  and the receiver.
+The range of bluetooth and specifically the nRF52832 are very dependent on the radio materials blocking (like walls) between the transmitter and the receiver.
 
 Another consideration is the interference caused by other devices including other bluetooth devices and other ruuvis!
 
