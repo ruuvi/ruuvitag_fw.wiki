@@ -1,0 +1,13 @@
+The ruuvi tag has been distributed with a 3 volt(nominal), 2000mAh CR2477 battery (since mm.dd.yy) with an environmental operating range of -40/+85°C.
+
+There is a very concerted effort that the distributed software use so little power that the battery life approaches shelf life.
+
+The nRF52832 specifications state recommended 3.6 to 1.7 volt supply. It provides brownout warnings at tenth volt variations from 2.8 to 1.7.
+
+Most lithium batteries start at just over 3.00V and drop to 3.00 within several hours after load is applied. They continue to output 3.00 volt for months (depending on temperature) with the as distributed ruuvi software. At some point they drop rapidly to 2.00 volts and then stop outputting. Self-discharge: less than 1% per year at 23°C. Shelf life: up to 10 years at max. 23°C.
+
+See 
+
+Informative graphs at [Renata Design Guide](http://www.renata.com/fileadmin/downloads/designersguide/DesignersGuide-2011_080813.pdf)
+
+Effects of temperature[Energizer](http://data.energizer.com/pdfs/temperat.pdf) 
