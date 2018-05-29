@@ -1,6 +1,6 @@
 The ruuvi tag has been distributed with a 3 volt(nominal), 2000mAh CR2477 battery (since mm.dd.yy) with an environmental operating range of -40/+85°C.
 
-There is a very concerted effort that the distributed software use so little power that the battery life approaches shelf life.
+There is a very concerted effort that the distributed software use so little power that the battery life approaches shelf life. As of version 2.2.2 the  average current is 30 uA.
 
 The nRF52832 specifications state recommended 3.6 to 1.7 volt supply. It provides brownout warnings at tenth volt variations from 2.8 to 1.7.
 
