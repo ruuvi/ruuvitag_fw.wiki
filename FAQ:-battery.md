@@ -1,4 +1,4 @@
-The ruuvi tag has been distributed with a 3 volt(nominal), 2000mAh CR2477 battery (since mm.dd.yy) with an environmental operating range of -40/+85°C.
+The ruuvi tag has been distributed with a 3 volt(nominal), 950mAh CR2477 battery (since mm.dd.yy) with an environmental operating range of -40/+85°C.
 
 There is a very concerted effort that the distributed software use so little power that the battery life approaches shelf life. As of version 2.2.2 the  average current is 30 uA.
 
@@ -11,3 +11,5 @@ See
 Informative graphs at [Renata Design Guide](http://www.renata.com/fileadmin/downloads/designersguide/DesignersGuide-2011_080813.pdf)
 
 Effects of temperature[Energizer](http://data.energizer.com/pdfs/temperat.pdf) 
+
+The battery shipped with the kickstart shipments was the 490mAh [CR2450HT](http://shop.battex.cz/pdf/CR2450HT.pdf)
