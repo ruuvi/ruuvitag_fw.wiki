@@ -6,10 +6,10 @@ The chip has several identifiers. None are printed on the enclosure so determini
 
 It broadcast in the bluetooth header. This is NOT available to Apple APplication interfaces.
 
-in the distributed firmware 
-<li>
-* It is replicated in the data portion of the raw/highres format 05 packet since May 2018. See [MyBeacons.info/packetFormats.html](http://mybeacons.info/packetFormats.html#highres)
+<ul>in the distributed firmware 
+<li> It is replicated in the data portion of the raw/highres format 05 packet since May 2018. See [MyBeacons.info/packetFormats.html](http://mybeacons.info/packetFormats.html#highres)
 
-* The first byte is included as the last character of the distributed the URL format 04 URL (since Sept 2-018) and displayed as a integer by ruu.vi as BEACON ID then  . See [MyBeacons.info/packetFormats.html](http://mybeacons.info/packetFormats.html#four]
+<li>The first byte is included as the last character of the distributed the URL format 04 URL (since Sept 2-018) and displayed as a integer by ruu.vi as BEACON ID then  . See [MyBeacons.info/packetFormats.html](http://mybeacons.info/packetFormats.html#four]
+<ul>
 
 * userID
