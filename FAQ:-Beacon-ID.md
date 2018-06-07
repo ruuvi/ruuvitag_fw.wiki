@@ -7,8 +7,10 @@ It broadcast in the bluetooth header. This information is NOT available to Apple
 It is replicated in the data portion of the raw/highres format 05 packet in the distributed firmware. For example:
  
 `00  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19 20 21 22 23
+
 05 12 D4 9C 40 C3 40 00 38 00 E4 03 E4 90 76 41 AD EE F7 FA 74 4A 1E 1A            B8 
-f  temp  humid atmp  xxxxx yyyyy zzzzz b   t m  -seq- ---- MAC -------- 
+
+f. temp  humid atmp  xxxxx yyyyy zzzzz b   t m  -seq- ---- MAC -------- 
 m                                      a   X o
 t                                      t   p v
                                            r #
