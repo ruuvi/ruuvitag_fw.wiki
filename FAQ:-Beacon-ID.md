@@ -4,6 +4,6 @@ The chip has several identifiers:
 * The MAC address: This is included in the bluetooth packet header. Unlike Network Interface Cards which have a manufacturers prefix and a unique remaining address, bluetooth MACs are simply a random 6 byte number. For example  several samples of N52832 have addresses of C4:C1:A5:FB:6D:46, 4C:32:75:97:3B:AE, F2:C0:C6:43:AD:03. The address is  stored in the chip at (see nRF52832 Product Specification v1.3 section 23.2 Packet configuration) Section 23.14 Registers includes the 
 
 It broadcast in the bluetooth header. This information is NOT available to Apple Application interfaces.
-It is replicated in the data portion of the raw/highres format 05 packet in the distributed firmware. See [MyBeacons.info/packetFormats.html](http://mybeacons.info/packetFormats.html#highres)
+It is replicated in the data portion of the raw/highres format 05 packet in the distributed firmware since May 2018. See [MyBeacons.info/packetFormats.html](http://mybeacons.info/packetFormats.html#highres)
 
 * The UUID
