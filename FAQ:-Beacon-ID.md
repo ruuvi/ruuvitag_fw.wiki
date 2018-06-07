@@ -11,7 +11,10 @@ It is replicated in the data portion of the raw/highres format 05 packet in the 
 05 12 D4 9C 40 C3 40 00 38 00 E4 03 E4 90 76 41 AD EE F7 FA 74 4A 1E 1A            B8 
 
 f. temp  humid atmp  xxxxx yyyyy zzzzz b   t m  -seq- ---- MAC -------- 
+
 m                                      a   X o
+
 t                                      t   p v
+
                                            r #
 `
