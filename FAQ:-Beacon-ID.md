@@ -13,11 +13,10 @@ It is broadcast in the bluetooth header. This is NOT available to Apple APplicat
 <li>URL format 04: The first byte is included as the last character of the the URL since Sept 2018 and displayed as a integer by ruu.vi as BEACON ID. See <a href=http://mybeacons.info/packetFormats.html#four target=MBU>MyBeacons.info/packetFormats.html</a>
 </ul>
 
-<li> DEVICEADDR[0..1] 
+<li> DEVICEADDR[0..1] , DEVICEADDRTYPE ( public:0, random:1)
 
 
 <li>userID
 
 </ul>
-
 
