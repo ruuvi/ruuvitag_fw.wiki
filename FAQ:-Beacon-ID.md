@@ -15,8 +15,7 @@ It is broadcast in the bluetooth header. This is NOT available to Apple APplicat
 
 <li> DEVICEADDR[0..1] , DEVICEADDRTYPE ( public:0, random:1)
 
-
-<li>userID
+<li>NFC Tag Header: NFC.TAGHEADER0..1. (see 13.1.38)
+<li>userID 
 
 </ul>
-
