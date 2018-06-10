@@ -4,8 +4,11 @@ There is a very concerted effort that the distributed software use little power.
 
 The nRF52832 specifications state recommended 3.6 to 1.7 volt supply. It provides brownout warnings at tenth volt variations from 2.8 to 1.7.
 
-Most lithium batteries start at just over 3.00V and drop to 3.00 within several hours after load is applied. They continue to output 3.00 volt for months (depending on temperature) with the as distributed ruuvi software. At some point they drop rapidly to 2.00 volts and then stop outputting. Self-discharge: less than 1% per year at 23°C. Shelf life: up to 10 years at max. 23°C.
+Most lithium (Lithium / Manganese Dioxide (Li/MnO2)) batteries start at just over 3.00V and drop to 3.00 within several hours after load is applied. They continue to output 3.00 volt for months (depending on temperature) with the as distributed ruuvi software. At some point they drop rapidly to 2.00 volts and then stop outputting. Self-discharge: less than 1% per year at 23°C. Shelf life: up to 10 years at max. 23°C.
 
+What's the diameter of a CR2450 battery, 24.50mm.
+
+Of course not using a coin battery and using another 3 Volt battery or other source is always a possibility.
 See 
 
 Informative graphs at [Renata Design Guide](http://www.renata.com/fileadmin/downloads/designersguide/DesignersGuide-2011_080813.pdf)
