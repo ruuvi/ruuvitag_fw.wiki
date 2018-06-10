@@ -6,9 +6,9 @@ The nRF52832 specifications state recommended 3.6 to 1.7 volt supply. It provide
 
 Most lithium (Lithium / Manganese Dioxide (Li/MnO2)) batteries start at just over 3.00V and drop to 3.00 within several hours after load is applied. They continue to output 3.00 volt for months (depending on temperature) with the as distributed ruuvi software. At some point they drop rapidly to 2.00 volts and then stop outputting. Self-discharge: less than 1% per year at 23°C. Shelf life: up to 10 years at max. 23°C.
 
-What's the diameter of a CR2450 battery, 24.50mm.
+What's the diameter of a CR2450 battery, 24.50mm, same as other 24xx cells.
 
-Of course not using a coin battery and using another 3 Volt battery or other source is always a possibility.
+Of course not using a coin battery and using another 3 Volt battery or other source is always a possibility. Including pairing LiFeS2 AA 1.5V.
 See 
 
 Informative graphs at [Renata Design Guide](http://www.renata.com/fileadmin/downloads/designersguide/DesignersGuide-2011_080813.pdf)
