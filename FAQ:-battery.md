@@ -1,4 +1,4 @@
-The ruuvi tag has been distributed with a 3 volt(nominal), 950mAh CR2477 battery (since mm.dd.yy) with an environmental operating range of -40/+85°C.
+The ruuvi tag has been distributed with a 3 volt, 950mAh CR2477 battery (since mm.dd.yy) with an environmental operating range of -40/+85°C.
 
 There is a very concerted effort that the distributed software use little power. As of version 2.2.2 the  average current is 30 uA. At 23°C lifetime is greater than 1 year.
 
