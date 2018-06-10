@@ -22,4 +22,8 @@ This is a sample of the RSSI over a 15 second period as measured by raspberry pi
 
 Min=54, average=68.3, max 74, 
 
+Here's a summary of 5,000 RSSI values taken by a raspberry pi at a 2 meter range with no movement.
+
+![RSSI at 2meters](http://myBeacons.info/RSSIat2meters.png)
+
 Your actual milage, i.e. range may vary.
