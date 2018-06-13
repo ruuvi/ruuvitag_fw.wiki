@@ -5,7 +5,7 @@ The chip has several identifiers. None are printed on the enclosure so determini
 <ul>
 <li>The MAC address: Unlike Network Interface Cards which have a manufacturers prefix and a unique remaining address, bluetooth MACs are simply a random 6 byte number. For example  several samples of N52832 have addresses of C4:C1:A5:FB:6D:46, 4C:32:75:97:3B:AE, F2:C0:C6:43:AD:03. The address is  stored in the chip at NRF_FICR->DEVICEID[0..1] a 64bit (sic) value. (see nRF52832 Product Specification v1.3 section 13.1.3 and 23.2 Packet configuration) Section 23.14 Registers includes the 
 
-It is broadcast in the bluetooth header. This is NOT available to Apple APplication interfaces.
+It is broadcast in the bluetooth header. This is NOT available to Apple APplication Interfaces.
 
 <ul>in the distributed firmware 
 <li>raw/highres format 05: It is replicated in the data portion of packet since April 2018. See <a href=http://mybeacons.info/packe tFormats.html#highres target=MBh>MyBeacons.info/packetFormats</a>
@@ -14,8 +14,10 @@ It is broadcast in the bluetooth header. This is NOT available to Apple APplicat
 </ul>
 
 <li> DEVICEADDR[0..1] , DEVICEADDRTYPE ( public:0, random:1)
-
 <li>NFC Tag Header: NFC.TAGHEADER0..1. (see 13.1.38)
 <li>userID 
 
 </ul>
+
+When the tag is in boot mode  (after holding the B button, pressing Reset and releasing B as indicated by a solid RED broadcasting as "RuuviBoot" ) the MAC is broadcast as one higher when running the applications. For example while in boot mode  **04** AD 43 C6 C0 F2 and in the application  **03** AD 43 C6 C0 F2.
+ 
