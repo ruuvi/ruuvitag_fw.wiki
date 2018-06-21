@@ -2,7 +2,7 @@ The range of bluetooth and specifically the nRF52832 are very dependent on the r
 
 Another consideration is the interference caused by other devices including other bluetooth devices and other ruuvis!
 <ul>maximum  expected range in meters
-<li> outdoors with a clear line of sight is 800.
+<li>Outdoors with a clear line of sight has been reported as high as 1,000M
 <li>Indoors, with standard home construction  more like 20. 
 <li>In an office building it may be only 10.
 </Ul>
