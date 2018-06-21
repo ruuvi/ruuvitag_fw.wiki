@@ -26,4 +26,6 @@ Here's a summary of 5,000 RSSI values taken by a raspberry pi at a 2 meter range
 
 ![RSSI at 2 meters](http://myBeacons.info/RSSIat2meters.png)
 
+nRF52832 does not support BT long range. 
+
 Your actual milage, i.e. range may vary.
