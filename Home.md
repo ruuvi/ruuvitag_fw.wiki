@@ -10,6 +10,8 @@ In **URL mode** a web browser URL is transmitted which invokes a page at the dom
 In **raw mode** packets are sent out which must be interpreted by one of several applications. One of which has been written to collect data in an Influx data base and presented by Grafana. <br>
 As of July 2018 (and the foreseeable future) <a href=http://mybeacons.info/packetFormats.html#fmt03>format 03</a> is transmitted by the firmware loaded at the factory.<br> Other formats are available by installing alternate firmware.
 
+As of July 2018, there is no "well known" firmware which collects data and periodically (or on command) dumps the data.
+
 ## [Eddystone](https://developers.google.com/beacons/eddystone)
  core frames: 
 * UID unique, static ID with a 10-byte Namespace component and a 6-byte Instance component.
