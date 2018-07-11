@@ -3,9 +3,9 @@
 These are the firmware projects currently available under ruuvi_examples:
 
 ## ruuvi_firmware
-This is the firmware which is installed at the factory. It samples the temperature/humidity/air-pressure sensor and accelerometer.  It immediately transmits bluetooth packets. The format, frequency and contents of the packets depends on if it is in highres (aka raw) or URL mode.
+This page describes the firmware which is installed at the factory. It samples the temperature/humidity/air-pressure sensor and accelerometer.  It immediately transmits bluetooth packets. The format, frequency and contents of the packets depends on if it is in highres (aka raw) or URL mode.
 
-In **URL mode** a web browser URL is transmitted.  That invokes a page at the domain `ruu.vi` which interprets the URL and displays the temperature, humidity and air-pressure.
+In **URL mode** a web browser URL is transmitted which invokes a page at the domain `ruu.vi` which interprets the page fragment contain encoded data and displays the temperature, humidity and air-pressure.
 
 In **raw mode** packets are sent out which must be interpreted by one of several applications. One of which has been written to collect data in an Influx data base and presented by Grafana. <br>
 As of July 2018 (and the foreseeable future) <a href=http://mybeacons.info/packetFormats.html#fmt03>format 03</a> is transmitted by the firmware loaded at the factory.<br> Other formats are available by installing alternate firmware.
