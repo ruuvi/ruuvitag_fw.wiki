@@ -2,8 +2,8 @@
 
 These are the firmware projects currently available under ruuvi_examples:
 
-## ruuvi_firmware
-This page describes the firmware which is installed at the factory. It samples the temperature/humidity/air-pressure sensor and accelerometer.  It immediately transmits bluetooth packets. The format, frequency and contents of the packets depends on if it is in highres (aka raw) or URL mode.
+## ruuvi_examples
+This includes the firmware which is installed at the factory. It samples the temperature/humidity/air-pressure sensor and accelerometer.  It immediately transmits bluetooth packets. The format, frequency and contents of the packets depends on if it is in highres (aka raw) or URL mode.
 
 In **URL mode** a web browser URL is transmitted which invokes a page at the domain `ruu.vi`. This page interprets the page fragment (Text following the '#') which contains encoded data and displays the temperature, humidity and air-pressure.
 
