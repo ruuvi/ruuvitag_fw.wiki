@@ -11,7 +11,7 @@ This includes the firmware LIKE that which is installed at the factory. It sampl
 
 `libraries/ruuvi_sensor_formats/sensortag.h` creates the packet.
 
-As of July 2018 (and the foreseeable future) <a href=http://mybeacons.info/packetFormats.html#fmt03>format 03</a> is transmitted by the firmware loaded at the factory.<br>
+As of July 2018 (and the foreseeable future) raw mode <a href=http://mybeacons.info/packetFormats.html#fmt03>format 03</a> is transmitted by the firmware loaded at the factory.<br>
 
 
 ## [Eddystone](https://developers.google.com/beacons/eddystone)
