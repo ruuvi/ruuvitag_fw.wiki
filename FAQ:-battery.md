@@ -1,12 +1,12 @@
-The ruuvi tag has been distributed with a 3 volt, 950mAh CR2477 battery (since mm.dd.yy) with an environmental operating range of -40/+85°C.
+The ruuvi tag has been distributed with a 3 volt, 950mAh CR2477 battery (since mm.dd.yy) with an environmental operating range of -40 to +85°C.
 
-There is a very concerted effort that the distributed software use little power. As of version 2.2.2 the  average current is 30 uA. At 23°C lifetime is greater than 1 year.
+There is a very concerted effort that the distributed software use little power. As of version 2.2.2 the  average current is less than 20 uA. At 23°C lifetime is expected to be greater than 1 year.
 
-The nRF52832 specifications state recommended 3.6 to 1.7 volt supply. It provides brownout warnings at tenth volt variations from 2.8 to 1.7.
+The nRF52832 specifications recommend a 3.6 to 1.7 volt supply. It provides brownout warnings at tenth volt variations from 2.8 to 1.7.
 
-Most lithium (Lithium / Manganese Dioxide (Li/MnO2)) batteries start at just over 3.00V and drop to 3.00 within several hours after load is applied. They continue to output 3.00 volt for months (depending on temperature) with the as distributed ruuvi software. At some point they drop rapidly to 2.00 volts and then stop outputting. Self-discharge: less than 1% per year at 23°C. Shelf life: up to 10 years at max. 23°C.
+Most Lithium / Manganese Dioxide (Li/MnO2, CR prefix) batteries start at just over 3.00V and drop to 3.00 within several hours after load is applied. They continue to output 3.00 volt for months (depending on temperature) with the as distributed ruuvi software. At some point they drop rapidly to 2.00 volts and then stop outputting. Self-discharge: less than 1% per year at 23°C. Shelf life: up to 10 years at max. 23°C.
 
-What's the diameter of a CR2450 battery, 24.50mm, same as other 24xx cells.
+The size of a CR2450 battery is 24mm diameter with a height of 50mm.
 
 Of course not using a coin battery and using another 3 Volt battery or other source is always a possibility. Including pairing LiFeS2 AA 1.5V.
 See 
