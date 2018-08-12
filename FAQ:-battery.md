@@ -6,7 +6,7 @@ The nRF52832 specifications recommend a 3.6 to 1.7 volt supply. It provides brow
 
 Most Lithium / Manganese Dioxide (Li/MnO2, CR prefix) batteries start at just over 3.00V and drop to 3.00 within several hours after load is applied. They continue to output 3.00 volt for months (depending on temperature) with the as distributed ruuvi software. At some point they drop rapidly to 2.00 volts and then stop outputting. Self-discharge: less than 1% per year at 23°C. Shelf life: up to 10 years at max. 23°C.
 
-The size of a CR2450 battery is 24mm diameter with a height of 50mm.
+The size of a CR2450 battery is 24mm diameter with a height of 5.0mm.
 
 Of course not using a coin battery and using another 3 Volt battery or other source is always a possibility. Including pairing LiFeS2 AA 1.5V.
 See 
