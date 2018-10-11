@@ -4,7 +4,9 @@ There is a very concerted effort that the distributed software use little power.
 
 The nRF52832 specifications recommend a 3.6 to 1.7 volt supply. It provides brownout warnings at tenth volt variations from 2.8 to 1.7.
 
-Most Lithium / Manganese Dioxide (Li/MnO2, CR prefix) batteries start at just over 3.00V and drop to 3.00 within several hours after load is applied. They continue to output 3.00 volt for months (depending on temperature) with the as distributed ruuvi software. At some point they drop rapidly to 2.00 volts and then stop outputting. Self-discharge: less than 1% per year at 23°C. Shelf life: up to 10 years at max. 23°C.
+The temperature/humidity/air-pressure sensor used is a BME280 which requires a VDD main supply voltage range: 1.71 V to 3.6V and VDDIO interface voltage range: 1.2 V to 3.6 V.
+
+Most Lithium / Manganese Dioxide (Li/MnO2, CR prefix) batteries start at just over 3.00V and drop to 3.00 within several hours after load is applied. They continue to output 3.00 volt slowly dropping to 2.7 for months (depending on temperature) with the as distributed ruuvi software. At some point they drop rapidly to 2.00 volts and then stop outputting. Self-discharge is less than 1% per year at 23°C. Shelf life is up to 10 years at max. 23°C.
 
 The size of a CR2450 battery is 24mm diameter with a height of 5.0mm.
 
