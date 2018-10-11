@@ -3,11 +3,11 @@ There have been cases where after updating the firmware the ruuvi returns to the
 The ruuvi development board along with the Nordic development kit and nrjprog can be used to recover the device.
 
 <pre>nrfjprog --family nrf52 \</pre>
-<pre>           --eraseall</pre>
+<pre>       --eraseall</pre>
 <pre> nrfjprog --family nrf52 \</pre>
-<pre>            --program ./builds/hex/sdk12/ruuvitag_b3_debug_bootloader.hex</pre>
+<pre>       --program ./builds/hex/sdk12/ruuvitag_b3_debug_bootloader.hex</pre>
 <pre> nrfjprog --family nrf52 \</pre>
-<pre>           --sectoranduicrerase \</pre>           
-<pre>           --program  ruuvi_examples/ruuvi_firmware/ruuvitag_b/s132/armgcc/_build/ruuvi_firmware.hex \</pre>
-<pre>          --reset</pre>
+<pre>       --sectoranduicrerase \</pre>           
+<pre>       --program  ruuvi_examples/ruuvi_firmware/ruuvitag_b/s132/armgcc/_build/ruuvi_firmware.hex \</pre>
+<pre>       --reset</pre>
 
