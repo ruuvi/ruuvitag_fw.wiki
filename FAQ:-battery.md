@@ -1,8 +1,8 @@
 The ruuvi tag has been distributed with a 3 volt, 950mAh CR2477 battery (since mm.dd.yy) with an environmental operating range of -40 to +85°C.
 
-There is a very concerted effort that the distributed software use little power. As of version 2.2.2 the average current is less than 20 uA. At 23°C lifetime is expected to be greater than 1 year. 
+There is a very concerted effort that the distributed software use little power. As of version 2.2.2 the average current is less than 20uA. At 23°C lifetime is expected to be greater than 1 year. 
 
-Theoretical current usage for the nRF52832 radio itself is 5.3mA when transmitting at 0dBm, adding the peripherals needed to run the radio 7.1mA
+Theoretical current usage for the nRF52832 radio itself is 5.3mA when transmitting at 0dBm, adding the peripherals needed to run the radio brings the requirement up to 7.1mA. Keeping the system idle most of the time significantly reduces the average current requirements.
 
 Additional current is used by the environmental sensor(temperature, humidity and air pressure) and accelerometer.
 
