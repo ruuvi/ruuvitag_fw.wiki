@@ -8,7 +8,7 @@ Theoretical current usage for the nRF52832 alone:
 
 The radio itself consumes 5.3mA when transmitting at 0dBm, adding the peripherals needed to run the radio 7.1mA
 
-Additional current is used by the environmental (temperature, humidity and air pressure) and accelerometer.
+Additional current is used by the environmental sensor(temperature, humidity and air pressure) and accelerometer.
 
 The nRF52832 specifications recommend a 3.6 to 1.7 volt supply. 
 (although not used as of 10/11/18, It provides brownout warnings at tenth volt variations from 2.8 to 1.7.)
