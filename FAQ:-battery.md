@@ -6,6 +6,8 @@ Theoretical current usage for the nRF52832 radio itself is 5.3mA when transmitti
 
 Additional current is used by the environmental sensor(temperature, humidity and air pressure) and accelerometer.
 
+Nordic has a [Online Power Profiler](https://devzone.nordicsemi.com/power/) which estimates the current consumed during data exchange. This can be used to demonstrate the effect of various configurations. For example at 4dBm with an interval of 100ms the total average current is 160uA. Reducing the interval to 1000ms reduces the average current to 10uA as you should expect.
+
 The nRF52832 specifications recommend a 3.6 to 1.7 volt supply. 
 (although not used as of 10/11/18, It provides brownout warnings at tenth volt variations from 2.8 to 1.7.)
 
