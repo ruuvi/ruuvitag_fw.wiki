@@ -1,6 +1,14 @@
 The ruuvi tag has been distributed with a 3 volt, 950mAh CR2477 battery (since mm.dd.yy) with an environmental operating range of -40 to +85°C.
 
-There is a very concerted effort that the distributed software use little power. As of version 2.2.2 the  average current is less than 20 uA. At 23°C lifetime is expected to be greater than 1 year.
+There is a very concerted effort that the distributed software use little power. As of version 2.2.2 the average current is less than 20 uA. At 23°C lifetime is expected to be greater than 1 year. 
+
+Theoretical current usage for the nRF52832 alone:
+*  SysON + RTC + LFRC = 1.2 + 0.1 + 0.6 = 1.9 uA
+*  SysON + RTC + LFRC + 64k RAM = 1.2 + 0.1 + 0.6 + 0.48 = 2.4 µA
+
+The radio itself consumes 5.3mA when transmitting at 0dBm, adding the peripherals needed to run the radio 7.1mA
+
+Additional current is used by the environmental (temperature, humidity and air pressure) and accelerometer.
 
 The nRF52832 specifications recommend a 3.6 to 1.7 volt supply. 
 (although not used as of 10/11/18, It provides brownout warnings at tenth volt variations from 2.8 to 1.7.)
