@@ -8,7 +8,7 @@ The chip has several identifiers. None are printed on the ruuvi enclosure so det
 
 It is broadcast in the bluetooth header. This is NOT available to Apple APplication Interfaces.
 
-<li>BLE name: The  second and first bytes (in lower case) are used  for example Ruuvi24c2.
+<li>BLE name: The  second and first bytes of DEVICEADDR[0] (in lower case) are used,  for example Ruuvi24c2.
 <ul>in the distributed firmware 
 <li>raw/highres format 05: It is replicated in the data portion of packet since April 2018. See <a href=http://mybeacons.info/packetFormats.html#highres target=MBh>MyBeacons.info/packetFormats</a>
 
