@@ -29,7 +29,7 @@ As of July 2018 (and the foreseeable future) raw mode <a href=http://mybeacons.i
 * DGerman doesn't know what is is. If you do please update this wiki
 
 ## Not available
-As of July 2018, there is no "well known" firmware which collects data and periodically (or on command) dumps the data.<br>
+As of November 2018, there is no "well known" firmware which collects data and periodically (or on command) dumps the data.<br>
 However, as battery powered Raspberry Pi could be placed "in the field" within range of a tag to collect historical data.
 (This comment is here because several people have asked for this.)
 
