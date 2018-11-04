@@ -1,4 +1,4 @@
-How that you've got some ruuvi tags, how do you get the data and display it.
+Now that you've got some ruuvi tags, how do you get the data and display it.
 
 * With the tag broadcasting the URL Format use a smart phone app to receive the URL string and view the webpage:
 
