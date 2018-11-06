@@ -20,7 +20,7 @@ Of course not using a coin battery and using another 3 Volt battery or other sou
 See 
 
 Informative graphs at [Renata Design Guide](http://www.renata.com/fileadmin/downloads/designersguide/DesignersGuide-2011_080813.pdf)
-![Li Coin Battery LIfetime2](http://MyBeacon.info/LiCoinBatteryLIfetime2.png)
+![Li Coin Battery LIfetime2](http://mybeacons.info/LiCoinBatteryLIfetime2.png)
 
 Effects of temperature [Energizer](http://data.energizer.com/pdfs/temperat.pdf) lithium coin (be sure to scroll down to the correct type battery).![Li Coin Battery Lifetime](http://MyBeacons.info/LiCoinBatteryLifetime.png)
 
