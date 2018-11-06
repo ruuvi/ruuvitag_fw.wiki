@@ -1,4 +1,4 @@
-The frequency (inverse (?) of the the interval ) for the distributed firmware is different for each mode,
+The frequency, inverse of the the interval, for the distributed firmware is different for each mode,
 
 <table>
 
@@ -6,9 +6,9 @@ The frequency (inverse (?) of the the interval ) for the distributed firmware is
 
 <tr><td> version <td  align=center>raw <br>(highres)<br> ms<td colspan=2 align=center>URL<br> ms 
 <tr><td>         <td>               <td>coded <td>measured
-<tr><td>2.2.0<td> <td>
-<tr><td>1.2.0<td> 500<td>500 <td>508<!-- D3:51 -->
-<tr><td>1.0.0<td>500 <td>500 'A'
+<tr><td>2.2.2<td> 1000<td>
+<tr><td>1.2.12<td> 1000<td>500 <td>508<!-- D3:51 -->
+<tr><td>1.0.1<td>1000 <td>500 
 </table>
 
 This seemingly very rapid transmission is an attempt to remediate the inherent poor percentage of sucessful packet reception of the BLE packets.
@@ -41,4 +41,4 @@ RSSI varied between -54 and -74 averaging -68 :
  15:06:15.024
  15:06:15.529
 </pre>
-Reducing the frequency would have minimal effect on the battery lifetime.
+Reducing the frequency has some effect on the battery lifetime, especially in harsh environments.
