@@ -1,6 +1,6 @@
 Summary: 
 * It's reasonable to expect that ruuvi tags will continue to run for over 10 months.
-* binary formats of packets include battery voltage and you should plan to replace the battery when the voltage drops below 2.5 volts
+* High Res formats of packets include battery voltage and you should plan to replace the battery when the voltage drops below 2.5 volts
 
 The ruuvi tag has been distributed with a 3 volt, 950mAh CR2477 battery (since mm.dd.yy) with an environmental operating range of -40 to +85°C.
 
