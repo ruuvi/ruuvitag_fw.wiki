@@ -22,6 +22,6 @@ See
 
 Informative graphs at [Renata Design Guide](http://www.renata.com/fileadmin/downloads/designersguide/DesignersGuide-2011_080813.pdf)
 
-Effects of temperature [Energizer](http://data.energizer.com/pdfs/temperat.pdf) lithium coin (be sure to scroll down to the correct type battery).![Li Coin Battery Lifetime](MyBeacons.info/LiCoinBatteryLifetime.png)
+Effects of temperature [Energizer](http://data.energizer.com/pdfs/temperat.pdf) lithium coin (be sure to scroll down to the correct type battery).![Li Coin Battery Lifetime](http://MyBeacons.info/LiCoinBatteryLifetime.png)
 
 The battery shipped with the kickstart shipments was the 490mAh [CR2450HT](http://shop.battex.cz/pdf/CR2450HT.pdf)
