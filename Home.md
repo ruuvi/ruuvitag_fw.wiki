@@ -3,7 +3,7 @@
 These are the firmware projects currently available under ruuvi_examples:
 
 ## ruuvi_firmware
-This includes the firmware LIKE that which is installed at the factory. It samples the temperature/humidity/air-pressure sensor and accelerometer.  It immediately transmits bluetooth packets. The format, frequency and contents of the packets depends on if it is in highres (aka raw) or URL mode. Pressing the **B** button switches modes.
+This includes the firmware which is installed at the factory. It samples the temperature/humidity/air-pressure sensor and accelerometer.  It immediately transmits bluetooth packets. The format, frequency and contents of the packets depends on if it is in highres (aka raw) or URL mode. Pressing the **B** button switches modes.
 
 * In **URL mode** (as indicated by a faint blinking green LED) a web browser URL is transmitted which invokes a page at the domain `ruu.vi`. This page interprets the page fragment (text following the '#') which contains encoded data and displays the temperature, humidity and air-pressure.
 
@@ -23,13 +23,7 @@ As of July 2018 (and the foreseeable future) raw mode <a href=http://mybeacons.i
 * GATT service
 
 ## ble_app_beacon
-* DGerman doesn't know what is is. If you do please update this wiki
+* iBeacon proof-of-concept code. 
 
 ## test_drivers
-* DGerman doesn't know what is is. If you do please update this wiki
-
-## Not available
-As of November 2018, there is no "well known" firmware which collects data and periodically (or on command) dumps the data.<br>
-However, as battery powered Raspberry Pi could be placed "in the field" within range of a tag to collect historical data.
-(This comment is here because several people have asked for this.)
-
+* For developers, this example is for trying out drivers. 
