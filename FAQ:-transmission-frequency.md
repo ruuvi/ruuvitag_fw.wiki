@@ -15,7 +15,7 @@ Here is a sample of packet reception times as seen by a raspberry pi zero
 Nothing was moving, the ruuvi and the pi were 4 meters apart, indoors.
 Notice the missing samples.
 <pre> >hcidump -t|\
-grep --line-buffered  --before-context=3  --after-context=4 'bdaddr C7:10:3C:68:24:C2'|\
+grep --line-buffered  --before-context=3  --after-context=4 'addr C7:10:3C:68:24:C2'|\
 egrep --line-buffered '2018|RSSI'
 2018-11-07 22:54:05.340086 > HCI Event: LE Meta Event (0x3e) plen 43
       RSSI: -65
