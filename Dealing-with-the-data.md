@@ -1,5 +1,6 @@
 Now that you've got some RuuviTags, how do you get the data and display it.
 * [Android ruuvi station](https://github.com/ruuvi/com.ruuvi.station)
+* [IOS CoreBeacons](https://itunes.apple.com/us/developer/roland-kubica/id1301516428)
 * [NodeJS node-ruuvitag](https://github.com/io53/node-ruuvitag)
 * [Java ruuvi Collector](https://github.com/scrin/RuuviCollector)
 * [Python ruuvitag-sensor](https://github.com/ttu/ruuvitag-sensor)
