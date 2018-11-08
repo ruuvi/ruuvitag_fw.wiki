@@ -14,7 +14,7 @@ raw/highres format 05: MAC is replicated in the data portion of packet since Apr
 
 The MAC address can be read via NFC scan on official Ruuvi firmware
 
-<li> BEACON ID : in URL format 04 (#B): The first byte of DEVICEID is included as the last character of the the URL since Sept 2017 and displayed as a integer by ruu.vi. See <a href=http://mybeacons.info/packetFormats.html#four target=MBU>MyBeacons.info/packetFormats.html</a> For Example DEVICEID of 1A D8 3B D2 F1 A1 2C 54 reports BEACON ID 71.
+<li> BEACON ID : in URL format 04 (#B): The first byte of DEVICEID is included as the last character of the the URL since Sept 2017 and displayed as a integer by ruu.vi. See <a href=http://mybeacons.info/packetFormats.html#four target=MBU>MyBeacons.info/packetFormats.html</a> For Example DEVICEID of 1A D8 3B D2 F1 A1 2C 54 reports BEACON ID 71. (The 1Ath 
 
 <li>BLE name: The  second and first bytes of DEVICEADDR[0], aka the fifth and sixth bytes of the MAC (in lower case) are used,  for example Ruuvi24c2.
 
