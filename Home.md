@@ -5,7 +5,9 @@ These are the firmware projects currently available under ruuvi_examples:
 ## ruuvi_firmware
 This includes the firmware which is installed at the factory. It samples the temperature/humidity/air-pressure sensor and accelerometer.  It immediately transmits bluetooth packets. The format, frequency and contents of the packets depends on if it is in highres (aka raw) or URL mode. Pressing the **B** button switches modes.
 
-* In **URL mode** (as indicated by a faint blinking green LED) a web browser URL is transmitted which invokes a page at the domain `ruu.vi`. This page interprets the page fragment (text following the '#') which contains encoded data and displays the temperature, humidity and air-pressure.
+* In **URL mode** (as indicated by a faint blinking green LED) a web browser URL is transmitted which invokes a page at the domain `ruu.vi`. This page interprets the page fragment (text following the '#') which contains encoded data and displays the temperature, humidity and air-pressure. This mode was compatible with Google's "nearby" support built into android devices which google removed in December 2018. Various apps can be used to retrieve the URL and link the page including on IOS nRFconnect(Nordic Semi), BLE scanner (BluePixelTech), blurfaro(phy.net).
+
+
 
 * In **raw mode** (as indicated by a faint blinking red LED) packets are sent out which must be interpreted by one of several applications. One of which has been written to collect data in an Influx data base and presented by Grafana. <br>
 
