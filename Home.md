@@ -31,5 +31,5 @@ As of July 2018 raw mode <a href=http://mybeacons.info/packetFormats.html#fmt03>
 
 
  **URL mode** (as indicated by a faint blinking green LED) a web browser URL is transmitted which invokes a page at the domain `ruu.vi`. This page interprets the page fragment (text following the '#') which contains encoded data and displays the temperature, humidity and air-pressure. This mode was compatible with Google's "nearby" support built into android devices which google removed in December 2018. Various apps can be used to retrieve the URL and link the page including on IOS nRFconnect(Nordic Semi), BLE scanner (BluePixelTech), blurfaro(phy.net). 
-Be advised that due to the fact that google / android no longer supports "nearby" notifications, this mode will not be available in versions after 2. Refer to the ruuvi **station** application available on both android and IOS platforms for the ability to display current sensor reading.
+Be advised that due to the fact that google / android no longer supports "nearby" notifications, this mode will not be available in versions after 2.4.1. Refer to the ruuvi **station** application available on both android and IOS platforms for the ability to display current sensor reading.
 
