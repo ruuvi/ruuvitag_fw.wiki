@@ -2,7 +2,7 @@
 
 It's reasonable to expect that ruuvi tags will continue to run for over 3 years at room temperature.
 
-The RuuviTags ship with a 3 volt, 1000mAh CR2477 battery with an environmental operating range of -20 to +60°C. Batteries with extended environment ranges are available. Self-discharge is less than 1% per year at 23°C. Shelf life is up to 10 years at max. 23°C.
+The RuuviTags ship with a 3 volt, 1000mAh CR2477 battery with an environmental operating range of -20 to +60°C. Batteries with extended environment ranges are available. 
 
 There is a very concerted effort that the distributed software use little power. As of version 2.2.2 the average current is less than 25uA. There is significant reduction in life expectancy as temperature increases. 
 
@@ -23,6 +23,7 @@ The nRF52832 specifications recommend a 3.6 to 1.7 volt supply.
 
 The temperature/humidity/air-pressure sensor used is a BME280 which requires a VDD main supply voltage range: 3.6 to 1.71 and VDDIO interface voltage range: 3.6 to 1.2.
 
+Self-discharge is less than 1% per year at 23°C. Shelf life is up to 10 years at max. 23°C.
 The size of a CR2450 battery is 24mm diameter with a height of 5.0mm.
 
 Of course not using a coin battery and using another 3 Volt battery or other source is always a possibility. Including pairing LiFeS2 AA 1.5V.
