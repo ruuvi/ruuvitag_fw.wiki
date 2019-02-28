@@ -4,7 +4,13 @@ It's reasonable to expect that ruuvi tags will continue to run for over 3 years 
 
 The RuuviTags ship with a 3 volt, 1000mAh CR2477 battery with an environmental operating range of -20 to +60°C. Batteries with extended environment ranges are available. 
 
-There is a very concerted effort that the distributed software use little power. As of version 2.2.2 the average current is less than 25uA. There is significant reduction in life expectancy as temperature increases. 
+There is a very concerted effort that the distributed software use little power.  
+As of version 2.4.2
+ * RAWv1 consumes ~15 uA, and should last for 6 years
+ * RAWv2 consumes ~18 uA, and should last for 5 years
+ * RAWV2_slow consumes ~13 uA and should last for 7 years
+
+There is significant reduction in life expectancy as temperature increases. 
 
 ### How much longer will the battery last?
 
