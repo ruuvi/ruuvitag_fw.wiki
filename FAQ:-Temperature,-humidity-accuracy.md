@@ -1,11 +1,13 @@
-This article needs to be completed.
+This article needs to be reviewed.
 
 There are frequently questions regarding the accuracy of the data reported by the Ruuvi tags (hence this FAQ).
 
-The Bosch BME280 [datasheet](https://ae-bst.resource.bosch.com/media/_tech/media/datasheets/BST-BME280-DS002.pdf) provides the details:
+While accuracy (as well as precision) are a consideration, each application has requirements that need to be considered. For example when weather monitoring, a difference in a few percent humidity or a few degrees temperature are frequently insignificant and even for trends can be ignored. Differences in different tags may not be important.
 
-* Humidity "Absolute accuracy tolerance &plusmn;3%RH" at 25&deg;C(77&deg;F)  within the 20..80%RH range. 
+The Bosch BME280 [datasheet](https://ae-bst.resource.bosch.com/media/_tech/media/datasheets/BST-BME280-DS002.pdf) provides details some are here:
+
+* Humidity: "Absolute accuracy tolerance" is &plusmn;3%RH at 25&deg;C(77&deg;F)  within the 20..80%RH range. According to a Bosch engineer this accuracy can be expected up to 90%RH but is only &plusmn;6%RH above 90%RH. This means that if the device is reporting 100%RH the actual humidity may be only 94%.
 <!-- When operating within the 0..60&deg;C(32..140&deg;F) range -->
-* Temperature
+* Temperature: "Full accuracy" is &plusmn;2&deg;C(1.8&deg;F) in the 0..65&deg;C(32..149&deg;F) range with a slight reduction to 1.25&deg;C(2.25&deg;F) below that.
 
-The response time, i.e. the time needed for the device to correctly report the data, is when there is 1m/sec airflow which within the enclosure should not be expected. This means that data reported may take a long time to accurately reflect the surrounding environment. 
+The minimal response time of 1second, i.e. the time needed for the BME280 device to correctly report the data, is when there is 1m/sec airflow which within the enclosure should not be expected. This means that data reported may take a long time to accurately reflect the surrounding environment. In fact, if conditions are changing fast enough the sensor may not report maximums or minimums.
