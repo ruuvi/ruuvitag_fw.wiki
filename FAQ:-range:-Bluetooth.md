@@ -6,14 +6,13 @@ Another consideration is the interference caused by other devices including othe
 <li>Indoors, with standard home construction  more like 20. 
 <li>In an office building it may be only 10.
 </Ul>
-Since the regulations restrict the maximum power output, the best way to increase range is to us a more sensitive receiver. 
+Since the regulations restrict the maximum power output, the best way to increase range is to use a more sensitive receiver. 
 
 If ruuvi is acting as a beacon this means that the range is dependent on the phone or bluetooth receiver (like on a Raspberry Pi).
 
 A possible means of extending the range is by adding a custom antenna.
 
 The radio output power is set in the nordic Semiconductor n58532 TXPOWER register in the range from +4 to -40 dBm. see 23.14.10 of nRF52832 Product Specification v1.3
-
 
 
 This is a sample of the RSSI over a 15 second period as measured by raspberry pi using hcidump with NO movement:
@@ -26,6 +25,14 @@ Here's a summary of 5,000 RSSI values taken by a raspberry pi at a 2 meter range
 
 ![RSSI at 2 meters](http://myBeacons.info/RSSIat2meters.png)
 
-nRF52832 does not support BT long range.  Even if it did See <a href=https://blog.nordicsemi.com/getconnected/bluetooth-5-in-smartphones>THIS</a> article from June 2018.
+nRF52832 does not support BT Long Range.  
 
-Your actual milage, i.e. range may vary.
+See <a href=https://blog.nordicsemi.com/getconnected/bluetooth-5-in-smartphones>This</a> Nordic article from June 2018.
+
+
+<a href=https://developer.apple.com/hardwaredrivers/BluetoothDesignGuidelines.pdf>Bluetooth Accessory Design Guidelines for Apple Products<a/> Section 23.<br>
+<a href=https://developer.apple.com/library/archive/qa/qa1931/_index.html>Apple Technical Q&A QA1931
+</a>
+
+
+Your actual mileage, i.e. range may vary.
