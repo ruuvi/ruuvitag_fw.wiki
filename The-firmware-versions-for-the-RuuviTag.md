@@ -108,20 +108,6 @@ To prevent the firmware collapsing into unmaintainable spaghetti, we use several
 
 In the future the power profile of each board will be taken as well as some integration tests will be run automatically.
 
-
-
-
-### Modularity
-The firmware is written with abstractions to implementations via function pointers. This enables the same firmware to use for example SHTC3 and BME280 sensors, the source of data is abstracted away and firmware only knows that it has temperature and humidity data available.
-
-This also allows the drivers module to import sensor manufacturer’s official drivers, as those require only function pointers to data transfers functions. The driver module provides manufacturer driver the information it needs to communicate with the sensors and transforms the information from manufacturer driver to a common format of all Ruuvi drivers. Right now sensors from STM, Bosch and Sensirion are supported.
-
-### Continuous Integration
-To prevent the firmware collapsing into unmaintainable spaghetti, we use several Continous Integration tools such as Jenkins for producing firmware builds, Ceedling for unit tests, PVS Studio for static code analysis, Doxygen for building documentation, Travis for running and publishing the results of the previous tools and SonarCloud tracking the CI status.
-
-In the future the power profile of each board will be taken as well as some integration tests will be run automatically.
-
-
 # Version 1x
  1.2.12, you can flash the full hex to your tag to restore the tag to original state. 
 
