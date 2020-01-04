@@ -62,38 +62,54 @@ The firmware logs 3.5 days worth of environmental data and the environmental dat
 
 ### Multiple board support
 The board definitions are in their own repository at https://github.com/ruuvi/ruuvi.boards.c. The board definition file has information of the pinout and sensors available. The application has responsibility of translating the definitions of the board files to different modules to avoid dependencies between modules, for example maximum I2C data rate on boards is translated to drivers with function task_i2c_init
+<pre>
+   switch (RUUVI_BOARD_I2C_FREQ)
+   {
+        case RUUVI_BOARD_I2C_FREQUENCY_100k:
+            config.frequency = RUUVI_INTERFACE_I2C_FREQUENCY_100k;
+            break;
 
-    `switch (RUUVI_BOARD_I2C_FREQ)`
-    `{`
-        `case RUUVI_BOARD_I2C_FREQUENCY_100k:`
-            `config.frequency = RUUVI_INTERFACE_I2C_FREQUENCY_100k;`
-            `break;`
+        case RUUVI_BOARD_I2C_FREQUENCY_250k:
+            config.frequency = RUUVI_INTERFACE_I2C_FREQUENCY_250k;
+            break;
 
-        `case RUUVI_BOARD_I2C_FREQUENCY_250k:`
-            `config.frequency = RUUVI_INTERFACE_I2C_FREQUENCY_250k;`
-            `break;`
+        case RUUVI_BOARD_I2C_FREQUENCY_400k:
+            config.frequency = RUUVI_INTERFACE_I2C_FREQUENCY_400k;
+            break;
 
-        `case RUUVI_BOARD_I2C_FREQUENCY_400k:`
-            `config.frequency = RUUVI_INTERFACE_I2C_FREQUENCY_400k;`
-            `break;`
-
-        `default:`
-            `config.frequency = RUUVI_INTERFACE_I2C_FREQUENCY_100k;`
-            `ruuvi_interface_log (RUUVI_INTERFACE_LOG_WARNING,`
-                                 `"Unknown I2C frequency, defaulting to 100k\r\n");`
-    `}`
+        default:
+            config.frequency = RUUVI_INTERFACE_I2C_FREQUENCY_100k;
+            ruuvi_interface_log (RUUVI_INTERFACE_LOG_WARNING,
+                                 "Unknown I2C frequency, defaulting to 100k \r\n");
+    }
+</pre>
 ### Firmware variants
+
 As of 3.28.13 there’s 4 firmware variants:
-*                        Default     Test       Longlife     Longmem
-* Advertisement interval   1285 ms    211 ms      9900 ms     1285 ms
-* Logging interval        5 minutes   6 seconds   5 minutes   12 hours
-* Memory length           3.5 days    1.7 hours   3.5 days     1.5 years
-* Battery on RuuviTag B   TBD, medium  TBD, short   TBD, long   TBD, medium
-* Runs system tests       No           Yes        No              No
-* Prints status to RTT    No           Yes        No              No
+<table>
+<tr><td>                   <td>    Default    <td> Test   <td>    Longlife  <td>   Longmem
+<tr><td>Advertisement interval <td>  1285 ms  <td>  211 ms  <td>    9900 ms <td>    1285 ms
+<tr><td>Logging interval     <td>   5 minutes <td>  6 seconds <td>  5 minutes  <td> 12 hours
+<tr><td>Memory length         <td>  3.5 days  <td>  1.7 hours <td>  3.5 days   <td>  1.5 years
+<tr><td>Battery on RuuviTag B  <td> TBD, medium <td> TBD, short <td>  TBD, long<td>   TBD, medium
+<tr><td>Runs system tests     <td>  No        <td>   Yes    <td>    No         <td>     No
+<tr><td>Prints status to RTT  <td>  No        <td>   Yes   <td>     No        <td>      No
 
-
+</table>
 Each of these variants serve a different need, and the individual values might be fine tuned later.
+
+### Modularity
+The firmware is written with abstractions to implementations via function pointers. This enables the same firmware to use for example SHTC3 and BME280 sensors, the source of data is abstracted away and firmware only knows that it has temperature and humidity data available.
+
+This also allows the drivers module to import sensor manufacturer’s official drivers, as those require only function pointers to data transfers functions. The driver module provides manufacturer driver the information it needs to communicate with the sensors and transforms the information from manufacturer driver to a common format of all Ruuvi drivers. Right now sensors from STM, Bosch and Sensirion are supported.
+
+### Continuous Integration
+To prevent the firmware collapsing into unmaintainable spaghetti, we use several Continous Integration tools such as Jenkins for producing firmware builds, Ceedling for unit tests, PVS Studio for static code analysis, Doxygen for building documentation, Travis for running and publishing the results of the previous tools and SonarCloud tracking the CI status.
+
+In the future the power profile of each board will be taken as well as some integration tests will be run automatically.
+
+
+
 
 ### Modularity
 The firmware is written with abstractions to implementations via function pointers. This enables the same firmware to use for example SHTC3 and BME280 sensors, the source of data is abstracted away and firmware only knows that it has temperature and humidity data available.
@@ -110,29 +126,7 @@ In the future the power profile of each board will be taken as well as some inte
  1.2.12, you can flash the full hex to your tag to restore the tag to original state. 
 
 * Ruuvi firmware 1.2.12 is available in full at [GitHub Releases](https://github.com/ruuvi/ruuvitag_fw/releases/tag/1.3.6.1)
-* Ruuvi FW beta version [2.2.2] has GATT connection and sends in data format 5 (also known as RAWv2) which has greater precision and movement counter for tracking physical activity of the tag
-* Espruino Javascript interpreter DFU packet can be downloaded from [RuuviLab](lab.ruuvi.com/DFU)
-* Eddystone beacon format is available at [GitHub Releases](https://github.com/ruuvi/ruuvitag_fw/releases/tag/1.3.6.1)
 
-You can fork the repository to make your own modifications both for personal and commercial use. 
-Each of these variants serve a different need, and the individual values might be fine tuned later.
-
-### Modularity
-The firmware is written with abstractions to implementations via function pointers. This enables the same firmware to use for example SHTC3 and BME280 sensors, the source of data is abstracted away and firmware only knows that it has temperature and humidity data available.
-
-This also allows the drivers module to import sensor manufacturer’s official drivers, as those require only function pointers to data transfers functions. The driver module provides manufacturer driver the information it needs to communicate with the sensors and transforms the information from manufacturer driver to a common format of all Ruuvi drivers. Right now sensors from STM, Bosch and Sensirion are supported.
-
-### Continuous Integration
-To prevent the firmware collapsing into unmaintainable spaghetti, we use several Continous Integration tools such as Jenkins for producing firmware builds, Ceedling for unit tests, PVS Studio for static code analysis, Doxygen for building documentation, Travis for running and publishing the results of the previous tools and SonarCloud tracking the CI status.
-
-In the future the power profile of each board will be taken as well as some integration tests will be run automatically.
-
-
-# Version 1x
- 1.2.12, you can flash the full hex to your tag to restore the tag to original state. 
-
-* Ruuvi firmware 1.2.12 is available in full at [GitHub Releases](https://github.com/ruuvi/ruuvitag_fw/releases/tag/1.3.6.1)
-* Ruuvi FW beta version [2.2.2] has GATT connection and sends in data format 5 (also known as RAWv2) which has greater precision and movement counter for tracking physical activity of the tag
 * Espruino Javascript interpreter DFU packet can be downloaded from [RuuviLab](lab.ruuvi.com/DFU)
 * Eddystone beacon format is available at [GitHub Releases](https://github.com/ruuvi/ruuvitag_fw/releases/tag/1.3.6.1)
 
