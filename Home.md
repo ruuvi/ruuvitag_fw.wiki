@@ -3,7 +3,7 @@
 These are the firmware projects currently available under ruuvi_examples:
 
 ## ruuvi_firmware
-This includes the firmware which is installed at the factory. It samples the temperature/humidity/air-pressure sensor and accelerometer.  Once powered it immediately transmits packets. See firmware versions page of this wiki for details.
+This includes the firmware which is installed at the factory. It samples the temperature/humidity/air-pressure sensor and accelerometer.  Once powered it immediately transmits packets. See [the firmware versions](https://github.com/ruuvi/ruuvitag_fw/wiki/The-firmware-versions-for-the-RuuviTag).
 
 ## [Eddystone](https://developers.google.com/beacons/eddystone)
  core frames: 
