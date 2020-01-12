@@ -1,4 +1,4 @@
-This wiki documents the firmware available for the RuuviTag. 
+This wiki documents the <a href=https://github.com/ruuvi/ruuvitag_fw/releases>firmware</a> available for the RuuviTag. 
 
 # Version 2.5.9 is a stable release as of October 31, 2019.
 
