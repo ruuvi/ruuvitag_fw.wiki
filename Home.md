@@ -18,3 +18,13 @@ This includes the firmware which is installed at the factory. It samples the tem
 
 ## test_drivers
 * For developers, this example is for trying out drivers. 
+
+
+# Table Of Contents for this Wiki 
+* [Dealing with the data](https://github.com/ruuvi/ruuvitag_fw/wiki/Dealing-with-the-data)
+* [Battery](https://github.com/ruuvi/ruuvitag_fw/wiki/FAQ:-battery)
+* [Range](https://github.com/ruuvi/ruuvitag_fw/wiki/FAQ:-range:-Bluetooth)
+* [RED LED of death](https://github.com/ruuvi/ruuvitag_fw/wiki/FAQ:-RED-LED-of-death)
+* [Temperature and humidity accuracy](https://github.com/ruuvi/ruuvitag_fw/wiki/FAQ:-Temperature,-humidity-accuracy)
+* [Transmission frequency prior to  3.x.x ](https://github.com/ruuvi/ruuvitag_fw/wiki/FAQ:-transmission-frequency)
+* [Firmware versions](https://github.com/ruuvi/ruuvitag_fw/wiki/The-firmware-versions-for-the-RuuviTag)
