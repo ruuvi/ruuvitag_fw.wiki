@@ -8,7 +8,7 @@ Grafana is included to view the data from a web page.
 
 Details about the genesis are available at [RPI Gateway](https://blog.ruuvi.com/rpi-gateway-6e4a5b676510)
 
-An SD card image can be downloaded from [ruuviberry_latest.zip](http://storage.ruuvi.com/ruuviberry_latest.zip) was ruuvicollector_2020-01-30.minimal.img compressed as 1,804MB. 
+An SD card image can be downloaded from [ruuviberry_latest.zip](http://storage.ruuvi.com/ruuviberry_latest.zip) which was ruuvicollector_2020-01-30.minimal.img compressed as 1,804MB. 
 
 It can be flashed onto an 8GB or larger SD card using a utility like [balenaEtcher](https://www.balena.io/etcher/)
 
