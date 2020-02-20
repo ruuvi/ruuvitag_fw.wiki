@@ -19,7 +19,7 @@ Predicting battery failure is extremely unreliable based on tracking battery vol
 High Res formats of packets include battery voltage and you should plan to replace the battery when the voltage drops below 2.5 volts
 
 When the battery nears end-of-life momentary droops cause the processor to reboot. This is manifested in a resetting of the MeasurementSequenceNumber which normally resets at 65,534. 
-![resets indicate EndOfLife](http://mybeacons.info/RuuviBatteryChange.png)
+![resets indicate EndOfLife](http://mybeacons.info/RuuviBatteryEOL-EC0F.png)
 
 Theoretical current usage for the nRF52832 radio itself is 5.3mA when transmitting at 0dBm, adding the peripherals needed to run the radio brings the requirement up to 7.1mA. Keeping the system idle most of the time significantly reduces the average current requirements.
 
