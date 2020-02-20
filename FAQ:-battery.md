@@ -21,6 +21,8 @@ High Res formats of packets include battery voltage and you should plan to repla
 When the battery nears end-of-life momentary droops cause the processor to reboot. This is manifested in a resetting of the MeasurementSequenceNumber which normally resets at 65,534. 
 ![resets indicate EndOfLife](http://mybeacons.info/RuuviBatteryEOL-EC0F.png)
 
+This tag mounted outside in Northern USA ran from 8/10/19 until 2/12/20.
+
 Theoretical current usage for the nRF52832 radio itself is 5.3mA when transmitting at 0dBm, adding the peripherals needed to run the radio brings the requirement up to 7.1mA. Keeping the system idle most of the time significantly reduces the average current requirements.
 
 Additional current is used by the environmental sensor(temperature, humidity and air pressure) and accelerometer.
