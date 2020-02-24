@@ -108,6 +108,8 @@ To prevent the firmware collapsing into unmaintainable spaghetti, we use several
 
 In the future the power profile of each board will be taken as well as some integration tests will be run automatically.
 
+# [Device Firmware Update Over The Air procedure](https://lab.ruuvi.com/dfu/)
+
 # Version 1x
  1.2.12, you can flash the full hex to your tag to restore the tag to original state. 
 
