@@ -6,9 +6,16 @@ While accuracy (as well as precision) are a consideration, each application has 
 
 The Bosch BME280 [datasheet](https://ae-bst.resource.bosch.com/media/_tech/media/datasheets/BST-BME280-DS002.pdf) provides details some are here:
 
-* Humidity: "Absolute accuracy tolerance" is &plusmn;3%RH at 25&deg;C(77&deg;F)  within the 20..80%RH range. According to a Bosch engineer this accuracy can be expected up to 90%RH but is only &plusmn;6%RH above 90%RH. This means that if the device is reporting 100%RH the actual humidity may be only 94%. <!-- When operating within the 0..60&deg;C(32..140&deg;F) range -->  The BME280 includes device unique correction coefficient factors used by the firmware. The Ruuvi Station IOS mobil application also provides establishing a subsequent per tag correction factor which assumes a constant discrepancy.  Discussion of Humidity calibration and testing is [here](https://blog.ruuvi.com/humidity-sensor-673c5b7636fc). Some devices have been known to report erroneous values and the maximum value is artificially capped at 100%.
+* Humidity: "Absolute accuracy tolerance" is &plusmn;3%RH at 25&deg;C(77&deg;F)  within the 20..80%RH range. According to a Bosch engineer this accuracy can be expected up to 90%RH but is only &plusmn;6%RH above 90%RH. This means that if the device is reporting 100%RH the actual humidity may be only 94%. <!-- When operating within the 0..60&deg;C(32..140&deg;F) range -->  The BME280 includes device unique trimming parameters used by the firmware. The Ruuvi Station IOS mobil application also provides establishing a subsequent per tag correction factor which assumes a constant discrepancy.  Discussion of Humidity calibration and testing is [here](https://blog.ruuvi.com/humidity-sensor-673c5b7636fc). Some devices have been known to report erroneous values and the maximum value is artificially capped at 100%.
 
 
 * Temperature: "Full accuracy" is &plusmn;2&deg;C(1.8&deg;F) in the 0..65&deg;C(32..149&deg;F) range with a slight reduction to 1.25&deg;C(2.25&deg;F) below that.
 
+The
+
 The minimal response time of 1second, i.e. the time needed for the BME280 device to correctly report the data, is when there is 1m/sec airflow which within the enclosure should not be expected. This means that data reported may take a long time to accurately reflect the surrounding environment. In fact, if conditions are changing fast enough the sensor may not report maximums or minimums.
+
+The BME280 includes oversampling to reduce noise.
+
+Alternate devices including STHC3 and TMP117 may be incorporated in the future.
+
