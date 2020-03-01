@@ -18,3 +18,5 @@ The BME280 includes oversampling to reduce noise.
 
 Alternate devices including STHC3 and TMP117 may be incorporated in the future.
 
+An additional discussion regarding one user's testing is [here](https://f.ruuvi.com/t/humidity-readings-problem/3816).
+
