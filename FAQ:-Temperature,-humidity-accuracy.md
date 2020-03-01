@@ -11,7 +11,6 @@ The Bosch BME280 [datasheet](https://ae-bst.resource.bosch.com/media/_tech/media
 
 * Temperature: "Full accuracy" is &plusmn;2&deg;C(1.8&deg;F) in the 0..65&deg;C(32..149&deg;F) range with a slight reduction to 1.25&deg;C(2.25&deg;F) below that.
 
-The
 
 The minimal response time of 1second, i.e. the time needed for the BME280 device to correctly report the data, is when there is 1m/sec airflow which within the enclosure should not be expected. This means that data reported may take a long time to accurately reflect the surrounding environment. In fact, if conditions are changing fast enough the sensor may not report maximums or minimums.
 
