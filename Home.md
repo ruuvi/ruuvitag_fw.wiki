@@ -21,6 +21,7 @@ This includes the firmware which is installed at the factory. It samples the tem
 
 
 # Table Of Contents for this Wiki 
+* [Discovering Ruuvi Tag's MAC address and more] 
 * [Dealing with the data](https://github.com/ruuvi/ruuvitag_fw/wiki/Dealing-with-the-data)
 * [Battery](https://github.com/ruuvi/ruuvitag_fw/wiki/FAQ:-battery)
 * [Range](https://github.com/ruuvi/ruuvitag_fw/wiki/FAQ:-range:-Bluetooth)
