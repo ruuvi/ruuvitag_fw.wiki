@@ -14,7 +14,7 @@ There is significant reduction in life expectancy as temperature increases.
 
 ### How much longer will the battery last?
 
-Predicting battery failure is extremely unreliable based on tracking battery voltage. This is largely due to the minor variation in output throughout most of the battery lifetime and the sudden degradation near end-of-life. Most Lithium / Manganese Dioxide (Li/MnO2, CR prefix) batteries start at just over 3.00V and drop to 3.00 within several hours after load is applied. They continue to output 3.00 volt slowly dropping to 2.7 for months (depending on temperature) with the distributed ruuvi software. At some point they drop rapidly to 2.00 volts and then stop outputting. 
+Predicting battery failure is extremely unreliable based on tracking battery voltage. This is largely due to the minor variation in output throughout most of the battery lifetime and the sudden degradation near end-of-life. Most Lithium / Manganese Dioxide (Li/MnO2, CR prefix) batteries start at just over 3.00V and drop to 3.00 within several hours after load is applied. They continue to output 3.00 volt slowly dropping to 2.7 for months (depending on temperature) with the distributed ruuvi software. At some point they drop rapidly below 2.00 volts.
 
 High Res formats of packets include battery voltage and you should plan to replace the battery when the voltage drops below 2.5 volts
 
