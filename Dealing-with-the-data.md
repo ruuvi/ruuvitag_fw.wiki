@@ -1,4 +1,11 @@
 Now that you've got some RuuviTags, how do you get the data and display it.
+* Ruuvi station for IOS: 
+Retrieve it from [App Store](https://apps.apple.com/us/app/ruuvi-station/id1384475885?ls=1)
+
+More information is at [f.ruuvi.com/t/ruuvi-station-ios-0-4-charts-for-connectable-firmware/3948](https://f.ruuvi.com/t/ruuvi-station-ios-0-4-charts-for-connectable-firmware/3948) and
+
+Gory details at [f.ruuvi.com/t/ruuvi-station-ios-public-beta-join-testflight/3192/13](https://f.ruuvi.com/t/ruuvi-station-ios-public-beta-join-testflight/3192/13)
+
 * [Android ruuvi station](https://github.com/ruuvi/com.ruuvi.station)
 * [IOS CoreBeacons](https://itunes.apple.com/us/developer/roland-kubica/id1301516428)
 * [NodeJS node-ruuvitag](https://github.com/io53/node-ruuvitag)
