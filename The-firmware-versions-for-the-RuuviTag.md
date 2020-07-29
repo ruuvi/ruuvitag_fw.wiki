@@ -98,6 +98,8 @@ As of 3.28.13 there’s 4 firmware variants:
 </table>
 Each of these variants serve a different need, and the individual values might be fine tuned later.
 
+These can be found at <a href=https://github.com/ruuvi/ruuvi.firmware.c/releases>github.com/ruuvi/ruuvi.firmware.c/releases</a>
+
 ### Modularity
 The firmware is written with abstractions to implementations via function pointers. This enables the same firmware to use for example SHTC3 and BME280 sensors, the source of data is abstracted away and firmware only knows that it has temperature and humidity data available.
 
