@@ -6,7 +6,7 @@ Movement: When the tag is moved in a combined X/Y/Z direction exceeding 64mG the
 
 Orientation: A (usually) static tag's orientation can be determined by examining the Acceleration-X, Y and Z values in [Format 03 (RAWv1)](https://github.com/ruuvi/ruuvi-sensor-protocols/blob/master/dataformat_03.md) and [Format 05 (RAWv2)](https://github.com/ruuvi/ruuvi-sensor-protocols/blob/master/dataformat_05.md) packets. Acceleration-Z will reflect the orientation i.e. flat like on a table which reports a value near 1.000. As the tag is inclined the value decreases until, when the tag is on edge, a small value ( like .004 or -.004) is reported. 
 
-If the tag is “on edge” X and Y can be used to understand a rotational position. There is no way to know the position of the sensor when the circuit board is inside the enclosure. The circuit board must be aligned and prevented from rotating within the enclosure and each tag must be calibrated.
+If the tag is positioned not exactly flat (like on edge) X and Y can be used to understand a rotational position. There is no way to know the position of the sensor when the circuit board is inside the enclosure. The circuit board must be aligned and prevented from rotating within the enclosure and each tag must be calibrated.
 
 
 
