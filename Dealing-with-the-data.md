@@ -16,4 +16,5 @@ Gory details at [f.ruuvi.com/t/ruuvi-station-ios-public-beta-join-testflight/319
 * [BlueWalker]( https://gitlab.com/jtaimisto/bluewalker)
 * [Raspberry Pi - SQL lite2 - Dweet](https://f.ruuvi.com/t/ruuvitag-logger-and-viewer-on-raspberry-pi-3/240)
 * [ IOTA-Tangle distributed ledger](https://github.com/sa19me90er/sensordataTangle?files=1)
-* [RuuviTag Discovery](https://github.com/balda/ruuvitag-discovery/)
+* [RuuviTag Discovery](https://github.com/balda/ruuvitag-discovery/) with using a web interface  and much more.
+* [Meazurem](https://www.meazurem.com)
