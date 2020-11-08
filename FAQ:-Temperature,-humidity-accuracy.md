@@ -4,7 +4,7 @@ There are frequently questions regarding the accuracy of the data reported by th
 
 While accuracy (as well as precision) are a consideration, each application has requirements that need to be considered. For example when weather monitoring, a difference in a few percent humidity or a few degrees temperature are frequently insignificant and even for trends can be ignored. Differences in different tags may not be important.
 
-The Bosch BME280 [datasheet](https://ae-bst.resource.bosch.com/media/_tech/media/datasheets/BST-BME280-DS002.pdf) provides details some are here:
+The Bosch BME280 [datasheet](https://www.bosch-sensortec.com/products/environmental-sensors/humidity-sensors-bme280/) provides details some are here:
 
 * Humidity: "Absolute accuracy tolerance" is &plusmn;3%RH at 25&deg;C(77&deg;F)  within the 20..80%RH range. According to a Bosch engineer this accuracy can be expected up to 90%RH but is only &plusmn;6%RH above 90%RH. This means that if the device is reporting 100%RH the actual humidity may be only 94%. <!-- When operating within the 0..60&deg;C(32..140&deg;F) range -->   "<b>Non-linear</b> contributions to the sensor data are corrected during the calculation of the relative humidity by the compensation formulas" which are used by the Ruuvi tag firmware. The Ruuvi Station IOS mobil application also provides establishing a subsequent per tag correction factor which assumes a constant discrepancy.  Discussion of Humidity calibration and testing is [here](https://blog.ruuvi.com/humidity-sensor-673c5b7636fc). Some devices have been known to report erroneous values and the maximum value is artificially capped at 100%.
 
