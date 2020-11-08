@@ -16,7 +16,7 @@ The minimal response time of 1second, i.e. the time needed for the BME280 device
 
 The BME280 includes oversampling to reduce noise.
 
-Alternate devices including STHC3 and [TMP117](https://blog.ruuvi.com/ruuvi-firmware-adding-a-new-sensor-6e973b2e8a9b) may be incorporated in the future.
+Alternate devices including [STHC3]https://www.sensirion.com/en/environmental-sensors/humidity-sensors/digital-humidity-sensor-shtc3-our-new-standard-for-consumer-electronics/) and [TMP117](https://blog.ruuvi.com/ruuvi-firmware-adding-a-new-sensor-6e973b2e8a9b) may be incorporated in the future.
 
 An additional discussion regarding one user's testing is [here](https://f.ruuvi.com/t/humidity-readings-problem/3816).
 
