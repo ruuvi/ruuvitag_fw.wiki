@@ -23,7 +23,7 @@ When the battery nears end-of-life momentary droops cause the processor to reboo
 
 This tag mounted outside in Northern USA ran from 8/10/19 until 2/12/20.
 
-![Lasts 17 days after first unexpected reset](http://MyBeacons/Ruuvi_20BC_Death.png)
+![Lasts 17 days after first unexpected reset](http://mybeacons.info/Ruuvi_20BC_Death.png)
 
 Theoretical current usage for the nRF52832 radio itself is 5.3mA when transmitting at 0dBm, adding the peripherals needed to run the radio brings the requirement up to 7.1mA. Keeping the system idle most of the time significantly reduces the average current requirements.
 
