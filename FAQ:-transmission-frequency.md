@@ -63,4 +63,5 @@ Reducing the frequency has some effect on the battery lifetime, especially in ha
 * Ruuvi tags "radiolocially" near the receiver have a better chance of being received without error so the frequency might be reduced.
 * Too many devices transmitting at a high frequency can overwhelm the gateway or other downstream facilities (for example the database).
 * Some sensors, in particular humidity, have an settling time and increasing the frequency will only report the same values.
-* Some conditions being observed change very slowly so decreasing the frequency may not effect the data even if some packets are lost.
+* Some conditions being observed change very slowly so decreasing the frequency may not effect the data even if some packets are lost. 
+* Some conditions, for example orientation (Z-axis), may change to a new value then back to a previous value and if the frequency is too slow the change will go unreported.
