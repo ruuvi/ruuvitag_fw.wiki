@@ -56,7 +56,7 @@ egrep --line-buffered '2018|RSSI'
 Reducing the frequency has some effect on the battery lifetime, especially in harsh environments.
 
 ## Additional thoughts
-* Changing the frequency: As of 11/22/20 firmware version 2.5.9 stable and 3.28.13 beta the only way to vary the frequency of transmission is to modify the source (see https://github.com/ruuvi/ruuvi.firmware.c/issues/172 for ideas in that).
+* Changing the frequency: As of 11/22/20 firmware version 2.5.9 stable and 3.28.13 beta the only way to vary the frequency of transmission is to modify the source (see https://github.com/ruuvi/ruuvi.firmware.c/issues/172 for ideas on that).
 * Reducing the frequency to more than 5 seconds has minimal, if any, effect on battery life as it approaches self life.
 * As the number of bluetooth devices in a given environment increases, it may be beneficial to reduce the frequency to avoid collisions.
 * Bluetooth advertising does not provide for retransmission in the event that the receiver detects an error or misses a packet. Increasing the frequency may mitigate this by transmitting the same data multiple times.
