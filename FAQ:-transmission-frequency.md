@@ -58,7 +58,7 @@ Reducing the frequency has some effect on the battery lifetime, especially in ha
 ## Additional thoughts
 * Changing the frequency: As of 11/22/20 firmware version 2.5.9 stable and 3.28.13 beta the only way to vary the frequency of transmission is to modify the source (see https://github.com/ruuvi/ruuvi.firmware.c/issues/172 for ideas on that).
 * Reducing the frequency to more than 5 seconds has minimal, if any, effect on battery life as it approaches self life.
-* As the number of bluetooth devices in a given environment increases, it may be beneficial to reduce the frequency to avoid collisions.
+* As the number of bluetooth devices in a given environment increases, it may be beneficial to reduce the frequency to avoid collisions. See https://f.ruuvi.com/t/monitoring-on-pi-zero-w-with-multiple-ruuvitags/3368/12 .
 * Bluetooth advertising does not provide for retransmission in the event that the receiver detects an error or misses a packet. Increasing the frequency may mitigate this by transmitting the same data multiple times.
 * Ruuvi tags "radiolocially" near the receiver have a better chance of being received without error so the frequency might be reduced.
 * Some sensors, in particular humidity, have an settling time and increasing the frequency will only report the same values.
