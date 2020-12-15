@@ -1,11 +1,11 @@
-This wiki documents the <a href=https://github.com/ruuvi/ruuvitag_fw/releases>firmware</a> available for the RuuviTag. 
+This wiki documents the <a href=https://github.com/ruuvi/ruuvitag_fw/releases>firmware</a> available for the Ruuvi. 
 
 # Version 2.5.9 is a stable release as of October 31, 2019.
 
 ### Modes
-Tag has 3 modes: RAWv1, RAWv2, RAWv2_slow. Modes are cycled by a short button press and retained after reboot.
+Sensor has 3 modes: RAWv1, RAWv2, RAWv2_slow. Modes are cycled by a short button press and retained after reboot.
 
-1. Tag is distributed starting in RAWv2 mode with the green LED blinking. It reports temperature, humidity, air pressure, instantaneous x-z-y acceleration values, battery voltage, Tx power, MovementCounter, MeasurementSequenceNUmber and the MAC address. This has been in use for over year and is supported by most of the community libraries. 
+1. Distributed starting in RAWv2 mode with the green LED blinking. It reports temperature, humidity, air pressure, instantaneous x-z-y acceleration values, battery voltage, Tx power, MovementCounter, MeasurementSequenceNUmber and the MAC address. This has been in use for over year and is supported by most of the community libraries. 
 1. RAWv2_slow mode advertises at 5 * 1285 ms interval to save battery, in total 6420 ms + 0-10 ms.
 1. RAWv1 with the red LED blinking only reports temperature, humidity, air pressure, instantaneous x-z-y acceleration values and Battery voltage
 1. URL mode is deprecated 
