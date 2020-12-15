@@ -22,7 +22,7 @@ Default advertisement interval (fast) is 1280 ms + random interval to match Appl
 1. RAWv2_slow consumes 14 uA at 3 volts, expected runtime is 6 years
 1. Power consumption is calculated at 3 V voltage, and life time is estimated at room temperature with a safety factor of 0.8
 
-# Version 3x as of 1/04/20 - Alpha State
+# Version Pre-release v3.29.3-rc1 12/15/20
 
 Only RAWv2 mode is supported with the green LED blinking. It reports temperature, humidity, air pressure, instantaneous x-z-y acceleration values, battery voltage, Tx power, MovementCounter, MeasurementSequenceNUmber and the MAC address.
 
@@ -31,8 +31,6 @@ Historical data is stored in the tag and is retrievable via Ruuvi Station for IO
 The button is unused.
 
 ## Internals
-As of 1/02/20 it is close to being ready for beta testers 
-
 Update to 3.x firmware brings no new features to most of the users right now, and you don’t need to update at this time unless you’re using Ruuvi Station on iOS and want to have charts and alerts.
 
 Breaks compatibility with existing Eddystone and Espruino firmwares, and it’s not possible to return the tag to 1.x or 2.x firmwares without a wired connection to the tag. While we haven’t heard of bricked tags, if something goes wrong with the SDK update only way to restore the tag is with a wired connection.
