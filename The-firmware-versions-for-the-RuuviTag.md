@@ -26,7 +26,7 @@ Default advertisement interval (fast) is 1280 ms + random interval to match Appl
 
 Only RAWv2 mode is supported with the green LED blinking. It reports temperature, humidity, air pressure, instantaneous x-z-y acceleration values, battery voltage, Tx power, MovementCounter, MeasurementSequenceNUmber and the MAC address.
 
-Historical data is stored in the tag and is retrievable via Ruuvi Station for IOS.
+Historical data is stored in the RuuviTag and is retrievable via Ruuvi Station for IOS.
 
 The button is unused.
 
