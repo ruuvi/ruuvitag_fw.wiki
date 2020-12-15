@@ -3,7 +3,7 @@ This wiki documents the <a href=https://github.com/ruuvi/ruuvitag_fw/releases>fi
 # Version 2.5.9 is a stable release as of October 31, 2019.
 
 ### Modes
-Sensor has 3 modes: RAWv1, RAWv2, RAWv2_slow. Modes are cycled by a short button press and retained after reboot.
+There are 3 modes: RAWv1, RAWv2, RAWv2_slow. Modes are cycled by a short button press and retained after reboot.
 
 1. Distributed starting in RAWv2 mode with the green LED blinking. It reports temperature, humidity, air pressure, instantaneous x-z-y acceleration values, battery voltage, Tx power, MovementCounter, MeasurementSequenceNUmber and the MAC address. This has been in use for over year and is supported by most of the community libraries. 
 1. RAWv2_slow mode advertises at 5 * 1285 ms interval to save battery, in total 6420 ms + 0-10 ms.
