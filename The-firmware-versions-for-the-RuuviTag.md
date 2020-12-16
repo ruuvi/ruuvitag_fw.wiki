@@ -5,7 +5,7 @@ This wiki documents the <a href=https://github.com/ruuvi/ruuvitag_fw/releases>fi
 ### Modes
 There are 3 modes: RAWv1, RAWv2, RAWv2_slow. Modes are cycled by a short button press and retained after reboot.
 
-1. Distributed starting in RAWv2 mode with the green LED blinking. It reports temperature, humidity, air pressure, instantaneous x-z-y acceleration values, battery voltage, Tx power, MovementCounter, MeasurementSequenceNUmber and the MAC address. This has been in use for over year and is supported by most of the community libraries. 
+1. Distributed starting in RAWv2 mode with the green LED blinking. It reports temperature, humidity, air pressure, instantaneous x-z-y acceleration values, battery voltage, Tx power, MovementCounter, MeasurementSequenceNUmber and the MAC address. This has been in use for nearly 2 years and is supported by most of the community libraries. 
 1. RAWv2_slow mode advertises at 5 * 1285 ms interval to save battery, in total 6420 ms + 0-10 ms.
 1. RAWv1 with the red LED blinking only reports temperature, humidity, air pressure, instantaneous x-z-y acceleration values and Battery voltage
 1. URL mode is deprecated 
@@ -33,16 +33,14 @@ The button is unused.
 ## Internals
 Update to 3.x firmware brings no new features to most of the users right now, and you don’t need to update at this time unless you’re using Ruuvi Station on iOS and want to have charts and alerts.
 
-Breaks compatibility with existing Eddystone and Espruino firmwares, and it’s not possible to return the tag to 1.x or 2.x firmwares without a wired connection to the tag. While we haven’t heard of bricked tags, if something goes wrong with the SDK update only way to restore the tag is with a wired connection.
-
-The green led blinks on device activity as before.
+No longer compatibile with existing Eddystone and Espruino firmwares and it’s not possible to return the tag to 1.x or 2.x firmwares without a wired connection to the tag. While we haven’t heard of bricked Ruuvitags, if something goes wrong with the SDK update only way to restore the RUuvitag is with a wired connection.
 
 The button doesn’t have a function.
 
 ## For the service providers and library developers
 The Ruuvi Firmware will no longer have the RAWv1 data format. Currently tags ship with 2.5.9 from our factory broadcast in the RAWv2 2 format. If your service works well with the latest RuuviTags from Ruuvi Shop, you don’t have to take any action.
 
-If your service would benefit from data logged into the RuuviTag itself, you can now read up to 3 days of logged data over GATT. The preview documentation of the GATT communication protocol can be found at docs.ruuvi.com 2 but please note that the docs are still a work in progress and might contain errors.
+If your service would benefit from data logged into the RuuviTag itself, you can now read up to 3 days of logged data over GATT. The preview documentation of the GATT communication protocol can be found at docs.ruuvi.com . The docs are a work in progress and might contain errors.
 
 For an example implementation of log reads you can explore @Rinat’s BTKit
 
