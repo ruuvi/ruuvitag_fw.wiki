@@ -86,7 +86,7 @@ As of 3.28.13 there’s 4 firmware variants:
 <tr><td>                   <td>    Default    <td> Test   <td>    Longlife  <td>   Longmem
 <tr><td>Advertisement interval <td>  1285 ms  <td>  211 ms  <td>    9900 ms <td>    1285 ms
 <tr><td>Logging interval     <td>   5 minutes <td>  6 seconds <td>  5 minutes  <td> 12 hours
-<tr><td>Memory length         <td>  3.5 days  <td>  1.7 hours <td>  3.5 days   <td>  1.5 years
+<tr><td>Log  period        <td>  3.5 days  <td>  1.7 hours <td>  3.5 days   <td>  1.5 years
 <tr><td>Battery on RuuviTag B  <td> TBD, medium <td> TBD, short <td>  TBD, long<td>   TBD, medium
 <tr><td>Runs system tests     <td>  No        <td>   Yes    <td>    No         <td>     No
 <tr><td>Prints status to RTT  <td>  No        <td>   Yes   <td>     No        <td>      No
