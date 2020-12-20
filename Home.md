@@ -24,6 +24,7 @@ This includes the firmware which is installed at the factory. It samples the tem
 * [Discovering Ruuvi Tag's MAC address and more](https://github.com/ruuvi/ruuvitag_fw/wiki/Discovering-Ruuvi-Tag's-MAC-address-and-more)
 * [Dealing with the data](https://github.com/ruuvi/ruuvitag_fw/wiki/Dealing-with-the-data)
 * [Accelerometer: Movement and orientation](https://github.com/ruuvi/ruuvitag_fw/wiki/Accelerometer-:-Ruuvi-Tag--movement-and-orientation)
+* [Barometric-pressure](https://github.com/ruuvi/ruuvitag_fw/wiki/barometric-pressure-sensor)
 * [Battery](https://github.com/ruuvi/ruuvitag_fw/wiki/FAQ:-battery)
 * [Range](https://github.com/ruuvi/ruuvitag_fw/wiki/FAQ:-range:-Bluetooth)
 * [RED LED of death](https://github.com/ruuvi/ruuvitag_fw/wiki/FAQ:-RED-LED-of-death)
