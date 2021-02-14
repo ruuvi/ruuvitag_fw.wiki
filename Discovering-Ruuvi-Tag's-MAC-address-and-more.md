@@ -13,10 +13,11 @@ SELECT last(mac), count(temperature) FROM ruuvi.autogen.ruuvi_measurements GROUP
 Either directly on the raspberry pi or from another "host" where influx is installed.
 
 
-This may take a little while (3-5 minutes) if you are running the ruuviCollector on a tiny little Pi Zero.
+This may take a little while (2-3 minutes) if you are running the ruuviCollector on a tiny little Pi Zero.
 
 
 If you have curl installed you can use something like:
-<pre>time curl --silent --show-error --get 'http://pi93graf:8086/query?' --data-urlencode "db=ruuvi" --data-urlencode "q=SELECT mac, last(temperature) FROM ruuvi.autogen.ruuvi_measurements GROUP BY mac"
+<pre>time curl --silent --show-error --get 'http://pi93graf:8086/query?' --data-urlencode "db=ruuvi" \
+--data-urlencode "q=SELECT mac, last(temperature) FROM ruuvi.autogen.ruuvi_measurements GROUP BY mac"
 </pre>
 But the output is hard (for humans) to unscramble.
