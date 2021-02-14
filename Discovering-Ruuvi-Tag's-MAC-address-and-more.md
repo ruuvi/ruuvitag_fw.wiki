@@ -14,5 +14,5 @@ SELECT last(mac), count(temperature) FROM ruuvi.autogen.ruuvi_measurements GROUP
 Either directly on the raspberry pi or from another "host" where influx is installed.
 
 If you have curl installed you can use something like:
-<pre>curl --silent --show-error --get 'http://pi93graf:8086/query?' --data-urlencode "db=ruuvi" --data-urlencode \
+<pre>curl --silent --show-error --get 'http://MyRpi:8086/query?' --data-urlencode "db=ruuvi" --data-urlencode \
 "q=SELECT SELECT last(mac), count(temperature) FROM ruuvi.autogen.ruuvi_measurements GROUP BY Mac  "</pre>
