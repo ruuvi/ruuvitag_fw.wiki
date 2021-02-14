@@ -16,4 +16,4 @@ Either directly on the raspberry pi or from another "host" where influx is insta
 
 If you have curl installed you can use something like:
 <pre>curl --silent --show-error --get 'http://MyRpi:8086/query?' --data-urlencode "db=ruuvi" --data-urlencode \
-"q=SELECT last(mac), count(temperature) FROM ruuvi.autogen.ruuvi_measurements GROUP BY Mac  "</pre>
+"q=SELECT last(mac), count(temperature) FROM ruuvi.autogen.ruuvi_measurements GROUP BY mac  "</pre>
