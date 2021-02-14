@@ -10,9 +10,11 @@ influx  -precision rfc3339 -database ruuvi  -host MyRpi
 
 SELECT last(mac), count(temperature) FROM ruuvi.autogen.ruuvi_measurements GROUP BY mac 
 </pre>
+Either directly on the raspberry pi or from another "host" where influx is installed.
+
+
 This may take a little while (3-5 minutes) if you are running the ruuviCollector on a tiny little Pi Zero.
 
-Either directly on the raspberry pi or from another "host" where influx is installed.
 
 <!--  oops that didn't work
 If you have curl installed you can use something like:
