@@ -9,8 +9,9 @@ If you already have ruuviCollector running you can list ALL the MAC address in t
 influx  -precision rfc3339 -database ruuvi  -host MyRpi 
 
 SELECT last(mac), count(temperature) FROM ruuvi.autogen.ruuvi_measurements GROUP BY mac 
-
 </pre>
+This may take a little while (3-5 minutes) if you are running the ruuviCollector on a tiny little Pi Zero.
+
 Either directly on the raspberry pi or from another "host" where influx is installed.
 
 If you have curl installed you can use something like:
