@@ -14,6 +14,8 @@ This may take a little while (3-5 minutes) if you are running the ruuviCollector
 
 Either directly on the raspberry pi or from another "host" where influx is installed.
 
+<!--  oops that didn't work
 If you have curl installed you can use something like:
 <pre>curl --silent --show-error --get 'http://MyRpi:8086/query?' --data-urlencode "db=ruuvi" --data-urlencode \
-"q=SELECT last(mac), count(temperature) FROM ruuvi.autogen.ruuvi_measurements GROUP BY mac  "</pre>
+"q=SELECT last(mac), count(temperature) FROM ruuvi.autogen.ruuvi_measurements GROUP BY Mac  " -->
+</pre>
