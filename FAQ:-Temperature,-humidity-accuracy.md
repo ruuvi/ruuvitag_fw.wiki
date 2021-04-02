@@ -4,7 +4,7 @@ There are frequently questions regarding the accuracy of the data reported by th
 
 While accuracy (as well as precision) are a consideration, each application has requirements that need to be considered. For example when weather monitoring, a difference in a few percent humidity or a few degrees temperature are frequently insignificant and even for trends can be ignored. Differences in different tags may not be important.
 
-Devices including Bosch BME280, Sensirion SHTC31  and [TMP117](https://blog.ruuvi.com/ruuvi-firmware-adding-a-new-sensor-6e973b2e8a9b) may be incorporated.
+Devices including Bosch BME280, Sensirion SHTC31  and [TMP117](https://blog.ruuvi.com/ruuvi-firmware-adding-a-new-sensor-6e973b2e8a9b) (temperature only) may be incorporated.
 
 * The Sensirion SHTC31 [datasheet](https://www.sensirion.com/fileadmin/user_upload/customers/sensirion/Dokumente/2_Humidity_Sensors/Datasheets/Sensirion_Humidity_Sensors_SHTC1_Datasheet.pdf) shows typical tolerance of &plusmn;2%RH Across the entire range.
 
