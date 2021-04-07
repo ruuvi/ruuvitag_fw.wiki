@@ -2,7 +2,8 @@ This wiki documents the <a href=https://github.com/ruuvi/ruuvitag_fw/releases>fi
 
 
 
-# Version Pre-release v3.30.0 2021-03-30 BETA!  -- See below for 2.5.9 information used in factory flashed tags.
+# Version Pre-release v3.30.0 2021-03-30 BETA!  
+### ##  See below for 2.5.9 information used in factory flashed tags.
 
 Only RAWv2 mode is supported with the green LED blinking. It reports temperature, humidity, air pressure, instantaneous x-z-y acceleration values, battery voltage, Tx power, MovementCounter, MeasurementSequenceNumber and the MAC address.
 
@@ -90,14 +91,14 @@ We use several Continous Integration tools such as Jenkins for producing firmwar
 
 In the future the power profile of each board will be taken.
 
-# [Device Firmware Update Over The Air procedure](https://lab.ruuvi.com/dfu/)
+## [Device Firmware Update Over The Air procedure](https://lab.ruuvi.com/dfu/)
 
-# Version 3.30.0
+### Version 3.30.0
 * Tag can be connected to for reading logged(historical) data. This is available in RuuviStation android application and RuuviStation for IOS.
 * DFU service is disabled by default but becomes enabled for the next connection after NFC scan or button press.
 * Future version may require an unlock code to be sent in order to enable the DFU service
 
-# Version 2.3x
+### Version 2.3x
 * Not connectable by default.
 * Firmware is updatable without physical access as when installed within walls...
 
