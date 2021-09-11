@@ -2,7 +2,7 @@ This wiki documents the <a href=https://github.com/ruuvi/ruuvitag_fw/releases>fi
 
 
 
-# Version v3.30.0 2021-09-09!  
+# Version v3.30.3 2021-09-09!  
 ### ##  See below for 2.5.9 information.
 
 Only RAWv2 mode is supported with the green LED blinking. It reports temperature, humidity, air pressure, instantaneous x-z-y acceleration values, battery voltage, Tx power, MovementCounter, MeasurementSequenceNumber and the MAC address.
@@ -20,7 +20,7 @@ Firmware is no longer compatible with Eddystone and Espruino firmware.
 ## For the service providers and library developers
 The Ruuvi Firmware no longer has the RAWv1 data format. 
 
-Tags ship with 2.5.9 from our factory broadcast in the RAWv2 2 format. If your service works with the RuuviTags from Ruuvi Shop, you don’t have to take any action.
+ 2.5.9  broadcast in the RAWv2 2 format. If your service works with the RuuviTags from Ruuvi Shop, you don’t have to take any action.
 
 If your service would benefit from data logged by the RuuviTag itself, you can now read  historical data over GATT. The documentation of the GATT communication protocol can be found at docs.ruuvi.com . The docs are a work in progress and might contain errors.
 
@@ -67,7 +67,7 @@ The board definitions are in their own repository at https://github.com/ruuvi/ru
 </pre>
 ### Firmware variants
 
-As of 3.28.13 there’s 4 firmware variants:
+As of 3.30.3 there’s 4 firmware variants:
 <table>
 <tr><td>                   <td>    Default    <td> Test   <td>    Longlife  <td>   Longmem
 <tr><td>Advertisement interval <td>  1285 ms  <td>  211 ms  <td>    9900 ms <td>    1285 ms
