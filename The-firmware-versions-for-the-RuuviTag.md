@@ -2,8 +2,8 @@ This wiki documents the <a href=https://github.com/ruuvi/ruuvitag_fw/releases>fi
 
 
 
-# Version Pre-release v3.30.0 2021-03-30 BETA!  
-### ##  See below for 2.5.9 information used in factory flashed tags.
+# Version v3.30.0 2021-09-09!  
+### ##  See below for 2.5.9 information.
 
 Only RAWv2 mode is supported with the green LED blinking. It reports temperature, humidity, air pressure, instantaneous x-z-y acceleration values, battery voltage, Tx power, MovementCounter, MeasurementSequenceNumber and the MAC address.
 
@@ -13,7 +13,7 @@ Holding the B button invokes a "factory reset" which clears all settings and his
 
 ## Internals
 
-To return the tag to 2.x firmwares a wired connection (i.e. Ruuvi and Nordic development kit boards and USB cable) are required.
+To install 2.x firmwares a wired connection (i.e. Ruuvi and Nordic development kit boards and USB cable) are required.
 
 Firmware is no longer compatible with Eddystone and Espruino firmware. 
 
