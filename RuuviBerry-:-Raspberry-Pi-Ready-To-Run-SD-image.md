@@ -1,4 +1,4 @@
-There is a SD card image available for the Raspberry Pi 3, 3+ and 4 (not pi Zero).
+There is a SD card image available for the Raspberry Pi 3, 3+ and 4 (not pi Zero)<sup>**</sup>.
  
 It sets up the raspberry Pi with Raspian Buster as an WiFI access point named RuuviCollector
 
@@ -16,5 +16,9 @@ You may want to use `ssh` (or the MSwindows ssh client `putty`) to login to `10.
 
 Addition configuration of RuuviColector like changing the `measurementUpdateLimit` can be done by editing `/home/pi/RuuviCollector/ruuvi-collector.properties`. Refer to  `/home/pi/RuuviCollector/ruuvi-collector.properties.example` for details.
 
-You can change the retention policy - which is 7 days - for the influx database with a command like `echo ALTER RETENTION POLICY default ON ruuvi DURATION 38d |influx `
+You can change the retention policy - which is 7 days - for the influx database with a command like 
 
+`echo ALTER RETENTION POLICY default ON ruuvi DURATION 38d |influx `
+
+
+**An unofficial versinn for Pi ZeroW is available at [MyBeacons.info](RuuviCollectorSD.html)
