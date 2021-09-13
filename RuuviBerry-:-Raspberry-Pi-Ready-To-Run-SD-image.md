@@ -21,4 +21,4 @@ You can change the retention policy - which is 7 days - for the influx database 
 `echo ALTER RETENTION POLICY default ON ruuvi DURATION 38d |influx `
 
 
-**An unofficial versinn for Pi ZeroW is available at [MyBeacons.info](RuuviCollectorSD.html)
+**An unofficial versinn for Pi ZeroW is available at [http://MyBeacons.info/RuuviCollectorSD.html](http://MyBeacons.info/RuuviCollectorSD.html)
