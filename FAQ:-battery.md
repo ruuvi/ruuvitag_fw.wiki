@@ -18,10 +18,10 @@ Predicting battery failure is extremely unreliable based on tracking battery vol
 
 High Res formats of packets include battery voltage and you should plan to replace the battery when the voltage drops below 2.5 volts
 
-When the battery nears end-of-life momentary droops cause the processor to reboot. This is manifested in a resetting of the MeasurementSequenceNumber which normally resets at 65,534. 
+When the battery nears end-of-life momentary droops cause the processor to reboot. This is manifested in a resetting of the MeasurementSequenceNumber which normally resets at 65,534. (voltage shown times 100)
 ![resets indicate EndOfLife](http://mybeacons.info/RuuviBatteryEOL-EC0F.png)
 
-This tag mounted outside in Northern USA ran from 8/10/19 until 2/12/20.
+This tag mounted outside in Northern USA ran from 8/10/19 until 2/12/20 (voltage shown times 10)
 
 ![Lasts 17 days after first unexpected reset](http://mybeacons.info/Ruuvi_20BC_Death.png)
 
@@ -34,7 +34,7 @@ Nordic has a [Online Power Profiler](https://devzone.nordicsemi.com/power/) whic
 The nRF52832 specifications recommend a 3.6 to 1.7 volt supply. 
 (Although not used as of 2/27/19, nRF52832 provides brownout warnings at tenth volt variations from 2.8 to 1.7.)
 
-The temperature/humidity/air-pressure sensor used is a BME280 which requires a VDD main supply voltage range: 3.6 to 1.71 and VDDIO interface voltage range: 3.6 to 1.2.
+A temperature/humidity/air-pressure sensor (BME280) requires a VDD main supply voltage range: 3.6 to 1.71 and VDDIO interface voltage range: 3.6 to 1.2.
 
 Self-discharge is less than 1% per year at 23°C. Shelf life is up to 10 years at max. 23°C.
 The size of a CR2450 battery is 24mm diameter with a height of 5.0mm.
@@ -47,3 +47,6 @@ Informative graphs at [Renata Design Guide](http://www.renata.com/fileadmin/down
 Effects of temperature [Energizer](http://data.energizer.com/pdfs/temperat.pdf) lithium coin (be sure to scroll down to the correct type battery).![Li Coin Battery Lifetime](http://MyBeacons.info/LiCoinBatteryLifetime.png)
 
 The battery shipped with the kickstart shipments was the 490mAh [CR2450HT](http://shop.battex.cz/pdf/CR2450HT.pdf) with an  temperature operating range of -40 to +125 °C.
+
+Extreme case battery only lasts 1 month! (voltage shown times 10)
+ ![short life battery](http://mybeacons.info/images/BatteryExtremeShortLife-1-month.png)
